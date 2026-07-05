@@ -1,0 +1,2 @@
+# awais-Git-demo
+this is my first git repository.
